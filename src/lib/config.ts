@@ -8,9 +8,7 @@ export const SITE_DESCRIPTION =
 // Updated once the production deployment URL is known.
 export const SITE_URL = "https://shamsa-solar.vercel.app";
 
-// TODO(owner): ضع رقم واتساب الفعلي لاستقبال طلبات العروض والصيانة، بصيغة دولية بدون + أو صفر بداية (مثال: 963912345678).
-// إلى أن يُستبدل هذا الرقم، نموذج "طلب عرض أو صيانة" سيفتح واتساب برقم غير فعّال.
-export const WHATSAPP_NUMBER = "";
+export const WHATSAPP_NUMBER = "963995840017";
 
 export const NAV_LINKS = [
   { href: "/", label: "الرئيسية" },
