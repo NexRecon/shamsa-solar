@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fbf6ea;
+  --background-alt: #f2e9d8;
+  --foreground: #2a2117;
+  --muted-foreground: #5c4f3d;
+
+  --accent: #f0a93a;
+  --accent-hover: #e0972a;
+  --on-accent: #241b10;
+  --accent-text: #9a4e1c;
+
+  --secondary: #a6541f;
+  --on-secondary: #ffffff;
+
+  --border: #96794a;
+  --divider: rgb(42 33 23 / 12%);
+
+  --destructive: #c1432a;
+  --on-destructive: #ffffff;
+  --success-text: #4f6b2e;
+
+  --font-body: var(--font-noto-sans-arabic);
+  --font-heading: var(--font-el-messiri);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-alt: var(--background-alt);
+  --color-foreground: var(--foreground);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-on-accent: var(--on-accent);
+  --color-accent-text: var(--accent-text);
+  --color-secondary: var(--secondary);
+  --color-on-secondary: var(--on-secondary);
+  --color-border: var(--border);
+  --color-divider: var(--divider);
+  --color-destructive: var(--destructive);
+  --color-on-destructive: var(--on-destructive);
+  --color-success-text: var(--success-text);
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-heading);
+}
+
+html {
+  color-scheme: light;
+  scroll-padding-top: 5.5rem;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), "Segoe UI", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading), "Segoe UI", sans-serif;
+}
+
+/* Visible focus ring everywhere, keyboard-only (mouse clicks don't trigger :focus-visible). */
+:focus-visible {
+  outline: 3px solid var(--accent-text);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Numbers and Latin identifiers (phone numbers, model names) stay left-to-right inside RTL text. */
+.ltr-nums {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
